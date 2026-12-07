@@ -96,6 +96,9 @@
         <mxCell id="QmNyp-UMjvRTSWnA9ef9-23" value="PE2-active&lt;br&gt;PE3-alarm&lt;div&gt;PB1-debug&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=default;fillColor=none;labelBorderColor=none;dashed=1;" vertex="1" parent="1">
           <mxGeometry x="1290" y="240" width="80" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="QmNyp-UMjvRTSWnA9ef9-32" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="QmNyp-UMjvRTSWnA9ef9-25" target="QmNyp-UMjvRTSWnA9ef9-31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="QmNyp-UMjvRTSWnA9ef9-25" value="SHT3_Init&#xa;SHT31-DIS-P" style="rounded=1;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="400" y="370" width="120" height="40" as="geometry" />
         </mxCell>
@@ -106,7 +109,10 @@
           <mxGeometry x="1400" y="180" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="QmNyp-UMjvRTSWnA9ef9-30" value="PB10-SCL&lt;br&gt;PB11-SDA" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=default;fillColor=none;labelBorderColor=none;dashed=1;" vertex="1" parent="1">
-          <mxGeometry x="530" y="380" width="80" height="40" as="geometry" />
+          <mxGeometry x="1460" y="240" width="80" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="QmNyp-UMjvRTSWnA9ef9-31" value="adc_Init" style="rounded=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="400" y="490" width="120" height="40" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
