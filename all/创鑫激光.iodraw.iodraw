@@ -78,6 +78,9 @@
         <mxCell id="QmNyp-UMjvRTSWnA9ef9-19" value="LED_Init&#xa;alarm/active/debug" style="rounded=1;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="400" y="250" width="120" height="40" as="geometry" />
         </mxCell>
+        <mxCell id="QmNyp-UMjvRTSWnA9ef9-21" value="PB6-SCL&lt;br&gt;PB7-SDA" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=default;fillColor=none;labelBorderColor=none;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="540" y="140" width="70" height="40" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
