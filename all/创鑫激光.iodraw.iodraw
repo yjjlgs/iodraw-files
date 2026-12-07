@@ -75,7 +75,7 @@
         <mxCell id="QmNyp-UMjvRTSWnA9ef9-17" value="&lt;span style=&quot;white-space: nowrap;&quot;&gt;PB6-SCL&lt;/span&gt;&lt;br style=&quot;white-space: nowrap;&quot;&gt;&lt;span style=&quot;white-space: nowrap;&quot;&gt;PB7-SDA&lt;/span&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;strokeColor=default;dashed=1;" vertex="1" parent="1">
           <mxGeometry x="1135" y="240" width="60" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="QmNyp-UMjvRTSWnA9ef9-19" value="LED_Init&#xa;报警/激活/" style="rounded=1;whiteSpace=wrap;" vertex="1" parent="1">
+        <mxCell id="QmNyp-UMjvRTSWnA9ef9-19" value="LED_Init&#xa;alarm/active/debug" style="rounded=1;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="400" y="250" width="120" height="40" as="geometry" />
         </mxCell>
       </root>
