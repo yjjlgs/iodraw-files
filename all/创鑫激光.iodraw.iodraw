@@ -61,7 +61,7 @@
           <mxGeometry x="400" y="130" width="120" height="40" as="geometry" />
         </mxCell>
         <mxCell id="QmNyp-UMjvRTSWnA9ef9-14" value="PB6-SCL&lt;br&gt;PB7-SDA" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=default;fillColor=none;labelBorderColor=none;dashed=1;" vertex="1" parent="1">
-          <mxGeometry x="530" y="130" width="70" height="40" as="geometry" />
+          <mxGeometry x="520" y="130" width="70" height="40" as="geometry" />
         </mxCell>
         <mxCell id="QmNyp-UMjvRTSWnA9ef9-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="QmNyp-UMjvRTSWnA9ef9-15" target="QmNyp-UMjvRTSWnA9ef9-16">
           <mxGeometry relative="1" as="geometry" />
@@ -97,7 +97,7 @@
           <mxGeometry x="400" y="370" width="120" height="40" as="geometry" />
         </mxCell>
         <mxCell id="QmNyp-UMjvRTSWnA9ef9-27" value="PB6-SCL&lt;br&gt;PB7-SDA" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=default;fillColor=none;labelBorderColor=none;dashed=1;" vertex="1" parent="1">
-          <mxGeometry x="540" y="140" width="70" height="40" as="geometry" />
+          <mxGeometry x="520" y="370" width="70" height="40" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
