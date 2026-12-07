@@ -57,8 +57,8 @@
         <mxCell id="QmNyp-UMjvRTSWnA9ef9-12" value="E2prom_Init" style="rounded=1;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="400" y="130" width="120" height="40" as="geometry" />
         </mxCell>
-        <mxCell id="QmNyp-UMjvRTSWnA9ef9-14" value="Text" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
-          <mxGeometry x="525" y="118" width="50" height="30" as="geometry" />
+        <mxCell id="QmNyp-UMjvRTSWnA9ef9-14" value="PB6-SCL&lt;br&gt;PB-SDA" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="530" y="120" width="70" height="40" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
