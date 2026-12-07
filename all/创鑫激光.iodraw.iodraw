@@ -26,7 +26,7 @@
     </mxGraphModel>
   </diagram>
   <diagram id="PdFAsXVipRNdXRsxKmpq" name="MFSC单模连续光纤激光器">
-    <mxGraphModel dx="940" dy="1031" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="450" dy="493" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -62,6 +62,9 @@
         </mxCell>
         <mxCell id="QmNyp-UMjvRTSWnA9ef9-15" value="AT32F403AVGT7&lt;div&gt;240Mhz&lt;br&gt;1M Flash 224KB SRAM&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;fontSize=32;" vertex="1" parent="1">
           <mxGeometry x="1090" y="410" width="390" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="QmNyp-UMjvRTSWnA9ef9-16" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1160" y="300" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
