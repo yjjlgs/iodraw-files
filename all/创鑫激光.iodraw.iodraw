@@ -60,8 +60,8 @@
         <mxCell id="QmNyp-UMjvRTSWnA9ef9-14" value="PB6-SCL&lt;br&gt;PB7-SDA" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=default;fillColor=none;labelBorderColor=none;dashed=1;" vertex="1" parent="1">
           <mxGeometry x="530" y="130" width="70" height="40" as="geometry" />
         </mxCell>
-        <mxCell id="QmNyp-UMjvRTSWnA9ef9-15" value="AT32F403AVGT7" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;fontSize=32;" vertex="1" parent="1">
-          <mxGeometry x="1090" y="410" width="280" height="100" as="geometry" />
+        <mxCell id="QmNyp-UMjvRTSWnA9ef9-15" value="AT32F403AVGT7&lt;div&gt;&lt;br/&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;fontSize=32;" vertex="1" parent="1">
+          <mxGeometry x="1090" y="410" width="280" height="130" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
