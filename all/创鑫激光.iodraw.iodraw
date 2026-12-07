@@ -129,8 +129,8 @@
         <mxCell id="QmNyp-UMjvRTSWnA9ef9-37" value="PA1-外控功率给定&#xa;PC0-进水口温度采样&#xa;PC1-泵源温度&#xa;PC2-QBH温度&#xa;PC3-泵源温度2&#xa;DMA1_Channel1-3-3传输完成中断&#xa;ADC1-0-1-注入通道转换完成中断" style="text;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=default;fillColor=none;labelBorderColor=none;dashed=1;" vertex="1" parent="1">
           <mxGeometry x="520" y="455" width="210" height="110" as="geometry" />
         </mxCell>
-        <mxCell id="QmNyp-UMjvRTSWnA9ef9-38" value="PA1-外控功率给定&#xa;PC0-进水口温度采样&#xa;PC1-泵源温度&#xa;PC2-QBH温度&#xa;PC3-泵源温度2&#xa;DMA1_Channel1-3-3传输完成中断&#xa;ADC1-0-1-注入通道转换完成中断" style="text;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=default;fillColor=none;labelBorderColor=none;dashed=1;" vertex="1" parent="1">
-          <mxGeometry x="530" y="465" width="210" height="110" as="geometry" />
+        <mxCell id="QmNyp-UMjvRTSWnA9ef9-38" value="PA1-外控功率给定&#xa;PC0-进水口温度采样&#xa;PC1-泵源温度&#xa;PC2-QBH温度&#xa;PC3-泵源温度2" style="text;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=default;fillColor=none;labelBorderColor=none;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="1720" y="250" width="130" height="90" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
