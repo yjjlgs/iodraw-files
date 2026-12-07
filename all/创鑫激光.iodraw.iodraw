@@ -114,8 +114,8 @@
         <mxCell id="QmNyp-UMjvRTSWnA9ef9-31" value="adc_Init" style="rounded=1;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="400" y="490" width="120" height="40" as="geometry" />
         </mxCell>
-        <mxCell id="QmNyp-UMjvRTSWnA9ef9-33" value="PA1-SCL&lt;br&gt;PB11-SDA" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=default;fillColor=none;labelBorderColor=none;dashed=1;" vertex="1" parent="1">
-          <mxGeometry x="520" y="490" width="80" height="40" as="geometry" />
+        <mxCell id="QmNyp-UMjvRTSWnA9ef9-33" value="PA1-&lt;span style=&quot;color: rgb(139, 148, 158); background-color: rgb(18, 19, 20); font-family: Consolas, &amp;quot;Courier New&amp;quot;, monospace; font-size: 14px; white-space: pre;&quot;&gt;PEAK_POWER_ADC（外控0-10V电压输入信号）&lt;/span&gt;&lt;br&gt;PB11-SDA" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=default;fillColor=none;labelBorderColor=none;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="520" y="490" width="340" height="40" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
