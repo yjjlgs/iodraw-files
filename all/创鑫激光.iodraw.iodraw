@@ -114,8 +114,8 @@
         <mxCell id="QmNyp-UMjvRTSWnA9ef9-31" value="adc_Init" style="rounded=1;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="400" y="490" width="120" height="40" as="geometry" />
         </mxCell>
-        <mxCell id="QmNyp-UMjvRTSWnA9ef9-33" value="PA1-外控功率给定&#xa;PC0-进水口温度采样&#xa;PC1-泵源温度&#xa;PC2-QBH温度&#xa;PC3-泵源温度2&#xa;" style="text;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=default;fillColor=none;labelBorderColor=none;dashed=1;" vertex="1" parent="1">
-          <mxGeometry x="520" y="465" width="130" height="90" as="geometry" />
+        <mxCell id="QmNyp-UMjvRTSWnA9ef9-33" value="PA1-外控功率给定&#xa;PC0-进水口温度采样&#xa;PC1-泵源温度&#xa;PC2-QBH温度&#xa;PC3-泵源温度2&#xa;DMA1_Channel1-传输完成中断" style="text;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=default;fillColor=none;labelBorderColor=none;dashed=1;" vertex="1" parent="1">
+          <mxGeometry x="490" y="460" width="190" height="100" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
