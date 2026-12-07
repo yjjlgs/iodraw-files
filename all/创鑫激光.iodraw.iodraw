@@ -51,8 +51,14 @@
         <mxCell id="QmNyp-UMjvRTSWnA9ef9-8" value="SYStick/NVIC/Delay&#xa;初始化" style="rounded=1;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="220" y="90" width="120" height="40" as="geometry" />
         </mxCell>
-        <mxCell id="QmNyp-UMjvRTSWnA9ef9-10" value="SYStick/NVIC/Delay&#xa;初始化" style="rounded=1;whiteSpace=wrap;" vertex="1" parent="1">
+        <mxCell id="QmNyp-UMjvRTSWnA9ef9-13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="QmNyp-UMjvRTSWnA9ef9-10" target="QmNyp-UMjvRTSWnA9ef9-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QmNyp-UMjvRTSWnA9ef9-10" value="peripheral_Init" style="rounded=1;whiteSpace=wrap;" vertex="1" parent="1">
           <mxGeometry x="220" y="210" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="QmNyp-UMjvRTSWnA9ef9-12" value="peripheral_Init" style="rounded=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="400" y="130" width="120" height="40" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
