@@ -45,8 +45,14 @@
         <mxCell id="QmNyp-UMjvRTSWnA9ef9-7" value="CAN1中断配置&lt;div&gt;&lt;br/&gt;&lt;/div&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;labelBorderColor=default;dashed=1;strokeColor=none;" vertex="1" parent="1">
           <mxGeometry x="170" y="480" width="150" height="20" as="geometry" />
         </mxCell>
+        <mxCell id="QmNyp-UMjvRTSWnA9ef9-11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="QmNyp-UMjvRTSWnA9ef9-8" target="QmNyp-UMjvRTSWnA9ef9-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="QmNyp-UMjvRTSWnA9ef9-8" value="SYStick/NVIC/Delay&#xa;初始化" style="rounded=1;whiteSpace=wrap;" vertex="1" parent="1">
-          <mxGeometry x="230" y="90" width="120" height="40" as="geometry" />
+          <mxGeometry x="220" y="90" width="120" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="QmNyp-UMjvRTSWnA9ef9-10" value="SYStick/NVIC/Delay&#xa;初始化" style="rounded=1;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="220" y="210" width="120" height="40" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
