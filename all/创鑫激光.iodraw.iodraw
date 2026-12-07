@@ -60,7 +60,7 @@
         <mxCell id="QmNyp-UMjvRTSWnA9ef9-14" value="PB6-SCL&lt;br&gt;PB7-SDA" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=default;fillColor=none;labelBorderColor=none;dashed=1;" vertex="1" parent="1">
           <mxGeometry x="530" y="130" width="70" height="40" as="geometry" />
         </mxCell>
-        <mxCell id="QmNyp-UMjvRTSWnA9ef9-15" value="AT32F403AVGT7&lt;div&gt;&lt;br/&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;fontSize=32;" vertex="1" parent="1">
+        <mxCell id="QmNyp-UMjvRTSWnA9ef9-15" value="AT32F403AVGT7&lt;div&gt;&lt;table style=&quot;width: 637px; border-collapse: collapse; table-layout: fixed; border-width: 1px; border-style: solid; border-color: rgb(224, 224, 224);&quot;&gt;&lt;tbody&gt;&lt;tr&gt;&lt;td style=&quot;width: 167px; min-width: 0px; padding: 10.7143px 12.8571px 10.7143px 0px; text-align: left; vertical-align: baseline; word-break: normal; border-width: 1px; border-style: solid; border-color: rgb(224, 224, 224);&quot;&gt;&lt;div class=&quot;ybc-p&quot;&gt;&lt;/div&gt;&lt;/td&gt;&lt;td style=&quot;width: 226px; min-width: 0px; padding: 10.7143px 12.8571px 10.7143px 0px; text-align: left; vertical-align: baseline; word-break: normal; border-width: 1px; border-style: solid; border-color: rgb(224, 224, 224);&quot;&gt;&lt;div class=&quot;ybc-p&quot;&gt;&lt;strong&gt;240 MHz&lt;/strong&gt;&lt;/div&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/tbody&gt;&lt;/table&gt;&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;fontStyle=1;fontSize=32;" vertex="1" parent="1">
           <mxGeometry x="1090" y="410" width="280" height="130" as="geometry" />
         </mxCell>
       </root>
